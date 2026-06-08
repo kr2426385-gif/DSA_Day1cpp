@@ -5,17 +5,20 @@ class Student
 public:
     string name = "kp";
     int age = 15;
-
-     Student(Student &originalObj){
-        this->name+=originalObj;
+    Student()
+    {
     }
-    
+
+    Student(Student &originalObj)
+    {
+        this->name = originalObj.name;
+    }
+
     void show()
     {
         cout << "Name : " << name << endl;
         cout << "Age : " << age;
     }
-   
 };
 int main()
 {
