@@ -64,6 +64,7 @@ int main()
     // 
 
     //  v.insert(v.begin(), 15);
+    //range based loop
     //  for (auto it : v)
     //  {
     //      cout << it << " ";

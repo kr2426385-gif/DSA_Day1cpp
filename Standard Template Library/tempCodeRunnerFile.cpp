@@ -1,1 +1,1 @@
-cout<<v.empty();
+mpp.erase(6);
