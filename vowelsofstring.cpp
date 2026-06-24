@@ -8,7 +8,7 @@ int main()
     getline(cin, str);
     int count = 0;
 
-    cout<<tolower();
+    
     for (char i = 0; i < str.size(); i++)
     {
         
